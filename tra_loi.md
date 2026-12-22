@@ -1,5 +1,5 @@
 
 
--  Khi chưa dat thu tu lop cho `.overlay`, chuot phai vao ten phong kham o dau trang roi chon Kiem tra thi phan tu duoc chon la the `p` voi lop `site-name`, tuc `<p class="site-name">Nha khoa Rang Xinh</p>`, vi DevTools chon phan tu chinh xac gom noi dung duoc nhan chuot.
+-  Khi chưa đặt thức tự lớp cho .overlay, chuột phải vào tên phòng khám ở đầu trang rồi chọn kiểm tra thì phần tử được chọn là thẻ p với lớp site-name tức class=site-name nhna khoa răng xinh thẻ p vì devtools chọn chính xác phần tử chứa nội dung được nhấn chuột
 
--  Nếu bỏ position của .dialog,thìt "Dong" khong con co `.dialog` lam diem tua vi lien ket dang `position: absolute`; no se tim phan tu thac dung gan nhat kha dung. Trong trang nay, diem tua se la `.overlay` vi `.overlay` co `position: fixed`. Neu khong co phan tu thac dung kha dung nao nua, no se tham chieu den block chua ban dau cua khung nhin.
+- Nếu bỏ position của .dialog thì nút "đóng" sẽ không có nữa .dialog  làm điểm tựa vì liên kết đang có position: absolute nút sẽ tìm phần tử định vị gần nhất ở trong trang này điểm tựa sẽ là .overlay tại vì nó có  có position: fixed. Nếu không có phần tử định vị nào gần hơn  nút sẽ tham chiếu đến block chứa ban đầu của khung nhìn 
